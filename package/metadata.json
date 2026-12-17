@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "cook-cxb",
+                "Email": "letmecookfornow@gmail.com"
+            }
+        ],
+        "Category": "Date and Time",
+        "Description": "Sci-fi rig clock with battery, CPU pulse and weather",
+        "Icon": "preferences-system-time",
+        "Id": "io.github.cook-cxb.scafrigclock",
+        "License": "GPL-2.0-or-later",
+        "Name": "S.C.A.F. Rig Clock",
+        "Version": "0.1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
